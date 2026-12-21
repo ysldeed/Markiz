@@ -1,0 +1,342 @@
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background-color: #F4EBDC;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+header{
+    display: flex;
+    text-align: center;
+    justify-content: space-evenly;
+
+}
+
+nav ul{
+     display: flex;
+    gap: 110px;
+    list-style: none;
+    width: 2000px;
+    height: 100px;
+    margin: auto;
+}
+nav ul li a{
+    color: rgb(0, 0, 0);
+    width: 200px;
+    height: 1rem;
+    margin-bottom: 20px;
+    margin-top: 30px;
+    font-size: 30px;
+    cursor: pointer;
+    transition:  0.1s ease;
+    display: flex;
+    text-decoration: none;
+
+   
+}
+nav a{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+
+}
+.logo{
+    display: flex;
+    justify-content: start;
+    
+}
+
+
+nav ul li a:hover{
+    color: rgb(46, 46, 46);
+    text-shadow:0 4px 12px rgba(214,35,0,0.45);
+}
+
+nav ul li a:active{
+     transform: scale(0.95);
+}
+
+
+.basic{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    background-color: #4E2412;
+     width: 100vw;
+    height: 100vh;
+}
+ 
+.basic h1{
+    font-size: 6rem;
+    color: #FEAA00;
+}
+
+.basic h2{
+    font-size: 100px;
+     color: #FEAA00
+}
+.basic p{
+    font-size: 50px;
+     color: #FEAA00
+}
+.basic button{
+    background-color: #D91604;
+    color: white;
+    border-radius: 40px;
+    border: 0px;
+    width: 200px;
+    height: 70px;
+    padding: 20px;
+    margin-bottom: 15px;
+    margin-top: 40px;
+    font-size: 20px;
+    cursor: pointer;
+    transition:  0.1s ease;
+}
+
+.basic button:hover{
+    background-color:#ce1302 ;
+}
+.basic button:active{
+    transform: scale(0.95);
+}
+
+
+/* Начало блока акций*/
+
+.blockStock{
+     display: flex;
+     justify-content: center;
+     gap: 200px;
+     height: 49vw;
+     padding: 40px 20px;
+
+}
+
+.stockBur a img{
+    display: block;
+    object-fit: contain;
+    width: 550px;
+    height: 670px;
+    padding: 8rem;
+
+    
+}
+
+.stock-list{
+    display: flex;
+    flex-direction: column;
+    padding: 8rem;
+}
+
+.stock-list h3{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.stock-list .p1{
+    font-size: 35px;
+    max-width: 280px;
+    font-weight: 500;
+      margin-bottom: 10px;
+
+}
+
+.stock-list .p2{
+    font-size: 35px;
+    max-width: 280px;
+    font-weight: 500;
+}
+.blockStock button{
+    background-color: #FEAA00;
+    color: white;
+    border-radius: 40px;
+    border: 0px;
+    width: 200px;
+    height: 70px;
+    padding: 20px;
+    margin-bottom: 15px;
+    margin-top: 40px;
+    font-size: 20px;
+    cursor: pointer;
+    transition:  0.1s ease;
+
+}
+
+.blockStock button:hover{
+    background-color:#e29701 ;
+}
+.blockStock button:active{
+    transform: scale(0.95);
+}
+/* Конец блока акций*/
+
+/* Начало блока новинок*/
+
+.block-novelty{
+    display: flex;
+    padding: 3rem 8%;
+    text-align: center;
+    background-color: #e29701;
+     height: 55vw;
+     flex-direction: column;
+     justify-content: center;
+     font-size: 25px;
+     font-weight: 600;
+
+}
+.novetly-hero{
+margin-bottom: 10rem;
+    font-size: 3rem;
+    margin-bottom: 5rem;
+}
+
+
+.novetly-list{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+gap: 10rem;
+text-align: center;
+
+}
+
+.novetly-list img{
+    height: 8rem;
+    width: 8rem;
+    cursor: pointer;
+    transition:  0.1s ease;
+background-color: white;
+border-radius: 3rem;
+
+}
+
+
+.novetly-list img:active{
+    transform: scale(0.95);
+}
+
+
+/* Конец блока новинок*/
+
+
+/* Начало блока регистрации */
+
+.registration {
+  display: flex;
+  align-items: center;      
+  height: 100vh;
+  padding-left: 40px;      
+}
+
+.logoBK2 {
+  height: 100vh;           
+  width: 500px;              
+  display: block;
+  object-fit: cover;
+
+}
+.logoBK2:active {
+  opacity: 0.65; 
+}
+
+.registration-blank {
+  width: 500px;
+  height: auto;
+  margin: 0 auto;           
+  background-color: #ffffff;
+  border: 1px solid #bcbcbc;
+  border-radius: 20px;
+  padding: 25px;
+}
+
+.registration-blank form {
+  display: flex;
+  flex-direction: column;
+}
+
+.registration-blank label {
+  margin-bottom: 20px;
+  font-size: 20px;
+  color: #000000;
+}
+
+.registration-blank input {
+  width: 95%;
+  padding: 15px;
+  margin-bottom: 16px;
+  border: 1px solid #747474;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+.registration-blank button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 8px;
+  background-color: #ce1302;
+  color: #ffffff;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.registration .registration-blank button:hover {
+  background-color: #a40f02;
+}
+
+
+.registration .registration-blank button:active {
+  transform: scale(0.95);
+}
+
+/* Конец блока регистрации */
+
+
+/* Начало блока Footer */
+
+footer {
+  background-color: #198134; 
+  padding: 50px 80px;        
+  display: grid;
+  grid-template-columns: 220px 1fr auto auto; 
+  grid-template-rows: repeat(3, auto);             
+  grid-auto-flow: column;                          
+  gap: 18px 20px;                                   
+  align-items: center;
+}
+
+footer p {
+  margin: 0;
+  font-size: 16px;
+  color: #111111;
+  cursor: pointer;
+}
+
+
+
+footer a {
+  width: 44px;
+  height: 44px;
+  background-color: #6b4e3d; 
+  color: #ffffff;            
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 20px;
+  grid-row: 3;               
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+
+
+
+footer a:hover {
+  background-color: #543d30;
+  transform: scale(1.05);
+}
+
+
+/* Конец блока Footer */
